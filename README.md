@@ -11,5 +11,6 @@ A modular Python web scraping pipeline built to extract product listings across 
 ## 🚀 Quick Start
 
 1. **Install dependencies:**
-   ```bash
-   pip install -r requirements.txt
+
+```bash
+pip install -r requirements.txt
